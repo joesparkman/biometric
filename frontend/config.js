@@ -1,0 +1,3 @@
+window.APP_CONFIG = {
+  API_URL: "https://REDACTED_API_GATEWAY_DOMAIN/Prod"
+};
